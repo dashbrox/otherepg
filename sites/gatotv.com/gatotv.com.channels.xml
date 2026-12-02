@@ -6,6 +6,7 @@
   <channel site="gatotv.com" site_id="2_de_panama" lang="es" xmltv_id="">2 de Panamá</channel>
   <channel site="gatotv.com" site_id="2_de_republica_dominicana_teleantillas" lang="es" xmltv_id="">2 de República Dominicana</channel>
   <channel site="gatotv.com" site_id="3_de_guatemala" lang="es" xmltv_id="">3 de Guatemala</channel>
+  <channel site="gatotv.com" site_id="4_de_costa_rica" lang="es" xmltv_id="">4 de Costa Rica</channel>
   <channel site="gatotv.com" site_id="4_de_el_salvador" lang="es" xmltv_id="">4 de El Salvador</channel>
   <channel site="gatotv.com" site_id="5_de_republica_dominicana_telemicro" lang="es" xmltv_id="">Telemicro</channel>
   <channel site="gatotv.com" site_id="5_el_lider_honduras" lang="es" xmltv_id="">5 de Honduras</channel>
@@ -72,11 +73,13 @@
   <channel site="gatotv.com" site_id="cartoonito_sur" lang="es" xmltv_id="">Cartoonito Sur</channel>
   <channel site="gatotv.com" site_id="cdn_deportes" lang="es" xmltv_id="">CDN Deportes</channel>
   <channel site="gatotv.com" site_id="chilevision" lang="es" xmltv_id="">Chilevisión (CHV)</channel>
+  <channel site="gatotv.com" site_id="cine_mexicano" lang="es" xmltv_id="">Cine Mexicano</channel>
   <channel site="gatotv.com" site_id="cinecanal_pacifico" lang="es" xmltv_id="">Cinecanal Pacífico</channel>
   <channel site="gatotv.com" site_id="cineclick" lang="es" xmltv_id="">CineClick</channel>
   <channel site="gatotv.com" site_id="cinelatino" lang="es" xmltv_id="">Cinelatino</channel>
   <channel site="gatotv.com" site_id="cinelatino_u_s_a" lang="es" xmltv_id="">Cinelatino USA</channel>
   <channel site="gatotv.com" site_id="cinema" lang="es" xmltv_id="">Cinema</channel>
+  <channel site="gatotv.com" site_id="cinema_platino" lang="es" xmltv_id="">Cinema Platino</channel>
   <channel site="gatotv.com" site_id="cinemax_chile" lang="es" xmltv_id="">Cinemax Chile</channel>
   <channel site="gatotv.com" site_id="cinemax_panregional" lang="es" xmltv_id="">Cinemax Panregional</channel>
   <channel site="gatotv.com" site_id="city_tv" lang="es" xmltv_id="">City TV</channel>
@@ -192,6 +195,7 @@
   <channel site="gatotv.com" site_id="noticias_py" lang="es" xmltv_id="">Noticias PY</channel>
   <channel site="gatotv.com" site_id="odisea" lang="es" xmltv_id="">Odisea</channel>
   <channel site="gatotv.com" site_id="panamericana_television" lang="es" xmltv_id="">Panamericana Televisión</channel>
+  <channel site="gatotv.com" site_id="panico" lang="es" xmltv_id="">Pánico</channel>
   <channel site="gatotv.com" site_id="paraguay_tv" lang="es" xmltv_id="">Paraguay TV</channel>
   <channel site="gatotv.com" site_id="paravision" lang="es" xmltv_id="">Paravisión</channel>
   <channel site="gatotv.com" site_id="pasiones_latinoamerica" lang="es" xmltv_id="">Pasiones Latinoamérica</channel>
