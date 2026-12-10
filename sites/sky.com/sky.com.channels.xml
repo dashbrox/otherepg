@@ -389,8 +389,8 @@
   <channel site="sky.com" site_id="3940" lang="en" xmltv_id="SkySportsArena.uk@HD">SkySp+ HD</channel>
   <channel site="sky.com" site_id="1302" lang="en" xmltv_id="SkySportsCricket.ie@SD">SkySp Cricket</channel>
   <channel site="sky.com" site_id="4081" lang="en" xmltv_id="SkySportsCricket.uk@HD">SkySpCricket HD</channel>
-  <channel site="sky.com" site_id="1306" lang="en" xmltv_id="SkySportsF1.ie@SD">SkySp F1</channel>
-  <channel site="sky.com" site_id="3835" lang="en" xmltv_id="SkySportsF1.uk@HD">SkySp F1 HD</channel>
+  <channel site="sky.com" site_id="1306" lang="en" xmltv_id="SkySportsF1.ie@SD">SkySp Darts</channel>
+  <channel site="sky.com" site_id="3835" lang="en" xmltv_id="SkySportsF1.uk@HD">SkySp DartsHD</channel>
   <channel site="sky.com" site_id="3840" lang="en" xmltv_id="SkySportsFootball.ie@SD">SkySp F&apos;ball</channel>
   <channel site="sky.com" site_id="3939" lang="en" xmltv_id="SkySportsFootball.uk@HD">SkySp F&apos;ball HD</channel>
   <channel site="sky.com" site_id="3049" lang="en" xmltv_id="SkySportsGolf.ie@HD">SkySp Golf HD</channel>
