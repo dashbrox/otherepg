@@ -52,6 +52,12 @@
   <channel site="movistarplus.es" site_id="chap10" lang="es" xmltv_id="">M+ Liga de Campeones 11</channel>
   <channel site="movistarplus.es" site_id="chap11" lang="es" xmltv_id="">M+ Liga de Campeones 12</channel>
   <channel site="movistarplus.es" site_id="chap12" lang="es" xmltv_id="">M+ Liga de Campeones 13</channel>
+  <channel site="movistarplus.es" site_id="chap13" lang="es" xmltv_id="">M+ Liga de Campeones 14</channel>
+  <channel site="movistarplus.es" site_id="chap14" lang="es" xmltv_id="">M+ Liga de Campeones 15</channel>
+  <channel site="movistarplus.es" site_id="chap15" lang="es" xmltv_id="">M+ Liga de Campeones 16</channel>
+  <channel site="movistarplus.es" site_id="chap16" lang="es" xmltv_id="">M+ Liga de Campeones 17</channel>
+  <channel site="movistarplus.es" site_id="chap18" lang="es" xmltv_id="">M+ Liga de Campeones 18</channel>
+  <channel site="movistarplus.es" site_id="chap19" lang="es" xmltv_id="">M+ Liga de Campeones 19</channel>
   <channel site="movistarplus.es" site_id="chapio" lang="es" xmltv_id="">M+ Liga de Campeones</channel>
   <channel site="movistarplus.es" site_id="chile" lang="es" xmltv_id="">TV Chile</channel>
   <channel site="movistarplus.es" site_id="cl13" lang="es" xmltv_id="">Calle 13</channel>
@@ -71,7 +77,6 @@
   <channel site="movistarplus.es" site_id="dazb2" lang="es" xmltv_id="">DAZN Baloncesto 2</channel>
   <channel site="movistarplus.es" site_id="dazb3" lang="es" xmltv_id="">DAZN Baloncesto 3</channel>
   <channel site="movistarplus.es" site_id="dazba" lang="es" xmltv_id="">DAZN Baloncesto</channel>
-  <channel site="movistarplus.es" site_id="dazmot" lang="es" xmltv_id="">DAZN MotoGP</channel>
   <channel site="movistarplus.es" site_id="dazn3" lang="es" xmltv_id="">DAZN 3</channel>
   <channel site="movistarplus.es" site_id="dazn4" lang="es" xmltv_id="">DAZN 4</channel>
   <channel site="movistarplus.es" site_id="daznl2" lang="es" xmltv_id="">DAZN LALIGA 2</channel>
