@@ -43,6 +43,7 @@
   <channel site="gatotv.com" site_id="adrenalina_sports_network" lang="es" xmltv_id="">Adrenalina Sports Network</channel>
   <channel site="gatotv.com" site_id="adult_swim_mexico" lang="es" xmltv_id="">Adult Swim México</channel>
   <channel site="gatotv.com" site_id="adult_swim_panregional" lang="es" xmltv_id="">Adult Swim Panregional</channel>
+  <channel site="gatotv.com" site_id="agrotendencia_tv" lang="es" xmltv_id="">Agrotendencia TV</channel>
   <channel site="gatotv.com" site_id="amc_colombia" lang="es" xmltv_id="">AMC Colombia</channel>
   <channel site="gatotv.com" site_id="amc_living_espana" lang="es" xmltv_id="">AMC Living España</channel>
   <channel site="gatotv.com" site_id="amc_mexico" lang="es" xmltv_id="">AMC México</channel>
@@ -74,6 +75,7 @@
   <channel site="gatotv.com" site_id="chilevision" lang="es" xmltv_id="">Chilevisión (CHV)</channel>
   <channel site="gatotv.com" site_id="cine_mexicano" lang="es" xmltv_id="">Cine Mexicano</channel>
   <channel site="gatotv.com" site_id="cinecanal_pacifico" lang="es" xmltv_id="">Cinecanal Pacífico</channel>
+  <channel site="gatotv.com" site_id="cineclick" lang="es" xmltv_id="">CineClick</channel>
   <channel site="gatotv.com" site_id="cinelatino" lang="es" xmltv_id="">Cinelatino</channel>
   <channel site="gatotv.com" site_id="cinelatino_u_s_a" lang="es" xmltv_id="">Cinelatino USA</channel>
   <channel site="gatotv.com" site_id="cinema" lang="es" xmltv_id="">Cinema</channel>
@@ -126,6 +128,7 @@
   <channel site="gatotv.com" site_id="espn_5_mexico" lang="es" xmltv_id="">ESPN 5 México</channel>
   <channel site="gatotv.com" site_id="espn_5_sudamerica" lang="es" xmltv_id="">ESPN 5 Sur</channel>
   <channel site="gatotv.com" site_id="espn_6_centroamerica_y_republica_dominicana" lang="es" xmltv_id="">ESPN 6 C. A. y R. D.</channel>
+  <channel site="gatotv.com" site_id="espn_6_mexico" lang="es" xmltv_id="">ESPN 6 México</channel>
   <channel site="gatotv.com" site_id="espn_6_sudamerica" lang="es" xmltv_id="">ESPN 6 Sur</channel>
   <channel site="gatotv.com" site_id="espn_7_sudamerica" lang="es" xmltv_id="">ESPN 7 Sudamérica</channel>
   <channel site="gatotv.com" site_id="espn_chile" lang="es" xmltv_id="">ESPN Chile</channel>
@@ -202,6 +205,7 @@
   <channel site="gatotv.com" site_id="rcn_colombia" lang="es" xmltv_id="">RCN Colombia</channel>
   <channel site="gatotv.com" site_id="rcn_novelas" lang="es" xmltv_id="">RCN Novelas</channel>
   <channel site="gatotv.com" site_id="rcn_nuestra_tele_internacional" lang="es" xmltv_id="">RCN Internacional</channel>
+  <channel site="gatotv.com" site_id="region_mas" lang="es" xmltv_id="">Región+</channel>
   <channel site="gatotv.com" site_id="rts" lang="es" xmltv_id="">RTS</channel>
   <channel site="gatotv.com" site_id="semillitas" lang="es" xmltv_id="">Semillitas</channel>
   <channel site="gatotv.com" site_id="senal_colombia" lang="es" xmltv_id="">Señal Colombia</channel>
@@ -232,11 +236,14 @@
   <channel site="gatotv.com" site_id="telemundo_mexico" lang="es" xmltv_id="">Telemundo México</channel>
   <channel site="gatotv.com" site_id="telemundo_panregional" lang="es" xmltv_id="">Telemundo PAN</channel>
   <channel site="gatotv.com" site_id="telemundo_puerto_rico" lang="es" xmltv_id="">Telemundo Puerto Rico</channel>
+  <channel site="gatotv.com" site_id="telenostalgia" lang="es" xmltv_id="">Telenostalgia</channel>
   <channel site="gatotv.com" site_id="telepacifico" lang="es" xmltv_id="">Telepacífico</channel>
   <channel site="gatotv.com" site_id="telesistema_11" lang="es" xmltv_id="">11 de República Dominicana</channel>
   <channel site="gatotv.com" site_id="teleunion_republica_dominicana" lang="es" xmltv_id="">Teleunion</channel>
   <channel site="gatotv.com" site_id="tlc_panregional" lang="es" xmltv_id="">TLC Panregional</channel>
+  <channel site="gatotv.com" site_id="tlnovelas_latinoamerica" lang="es" xmltv_id="">TLNovelas LATAM</channel>
   <channel site="gatotv.com" site_id="tlnovelas_mexico" lang="es" xmltv_id="">TLNovelas México</channel>
+  <channel site="gatotv.com" site_id="tn23" lang="es" xmltv_id="">TN23</channel>
   <channel site="gatotv.com" site_id="tnt_centroamerica_y_caribe" lang="es" xmltv_id="">TNT Centroamérica y Caribe</channel>
   <channel site="gatotv.com" site_id="tnt_novelas_guatemala" lang="es" xmltv_id="">TNT Novelas GT</channel>
   <channel site="gatotv.com" site_id="tnt_novelas_latinoamerica" lang="es" xmltv_id="">TNT Novelas LATAM</channel>
@@ -247,6 +254,7 @@
   <channel site="gatotv.com" site_id="tsi_honduras" lang="es" xmltv_id="">Telesistema Informativo (TSI)</channel>
   <channel site="gatotv.com" site_id="tudn_centroamerica" lang="es" xmltv_id="">TUDN Centroamérica</channel>
   <channel site="gatotv.com" site_id="tv5monde" lang="es" xmltv_id="">TV5Monde</channel>
+  <channel site="gatotv.com" site_id="tv_agro_centroamerica" lang="es" xmltv_id="">TV Agro C. A.</channel>
   <channel site="gatotv.com" site_id="tv_azteca_corazon" lang="es" xmltv_id="">TV Azteca Corazón</channel>
   <channel site="gatotv.com" site_id="tv_azteca_deportes" lang="es" xmltv_id="">TV Azteca Deportes</channel>
   <channel site="gatotv.com" site_id="tv_azteca_mundo" lang="es" xmltv_id="">TV Azteca Mundo</channel>
