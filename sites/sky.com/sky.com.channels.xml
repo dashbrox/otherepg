@@ -155,7 +155,6 @@
   <channel site="sky.com" site_id="3916" lang="en" xmltv_id="ColorsRishteyEurope.in@SD">ColorsRishtey</channel>
   <channel site="sky.com" site_id="3705" lang="en" xmltv_id="ComedyCentral.ie@SD">ComedyCentral</channel>
   <channel site="sky.com" site_id="4056" lang="en" xmltv_id="ComedyCentral.uk@HD">ComedyCentHD</channel>
-  <channel site="sky.com" site_id="3802" lang="en" xmltv_id="ComedyCentral.uk@Plus1">ComedyCent+1</channel>
   <channel site="sky.com" site_id="2510" lang="en" xmltv_id="ComedyCentral.uk@SD">ComedyCentral</channel>
   <channel site="sky.com" site_id="2709" lang="en" xmltv_id="ComedyCentralExtra.ie@SD">ComedyXtra</channel>
   <channel site="sky.com" site_id="1813" lang="en" xmltv_id="ComedyCentralExtra.uk@SD">ComedyXtra</channel>
@@ -290,11 +289,9 @@
   <channel site="sky.com" site_id="3147" lang="en" xmltv_id="NHKWorldJapan.jp@SD">NHK World HD</channel>
   <channel site="sky.com" site_id="2517" lang="en" xmltv_id="Nickelodeon.ie@SD">Nickelodeon</channel>
   <channel site="sky.com" site_id="4069" lang="en" xmltv_id="Nickelodeon.uk@HD">NickelodeonHD</channel>
-  <channel site="sky.com" site_id="1845" lang="en" xmltv_id="Nickelodeon.uk@Plus1">Nickelodeon+1</channel>
   <channel site="sky.com" site_id="1846" lang="en" xmltv_id="Nickelodeon.uk@SD">Nickelodeon</channel>
   <channel site="sky.com" site_id="3356" lang="en" xmltv_id="NickJr.ie@SD">Nick Jr.</channel>
   <channel site="sky.com" site_id="4039" lang="en" xmltv_id="NickJr.uk@HD">Nick Jr. HD</channel>
-  <channel site="sky.com" site_id="5089" lang="en" xmltv_id="NickJr.uk@Plus1">Nick Jr+1</channel>
   <channel site="sky.com" site_id="1857" lang="en" xmltv_id="NickJr.uk@SD">Nick Jr.</channel>
   <channel site="sky.com" site_id="5192" lang="en" xmltv_id="NickJrToo.ie@SD">Nick Jr. Too</channel>
   <channel site="sky.com" site_id="4340" lang="en" xmltv_id="NickJrToo.uk@SD">Nick Jr. Too</channel>
