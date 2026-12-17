@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
   <channel site="sky.com" site_id="1005" lang="en" xmltv_id="">Times Radio</channel>
-  <channel site="sky.com" site_id="1011" lang="en" xmltv_id="">PBC</channel>
   <channel site="sky.com" site_id="1015" lang="en" xmltv_id="">Really+1</channel>
   <channel site="sky.com" site_id="1027" lang="en" xmltv_id="">TLC HD</channel>
   <channel site="sky.com" site_id="1035" lang="en" xmltv_id="">SkySpBoxOffHD</channel>
@@ -313,7 +312,6 @@
   <channel site="sky.com" site_id="1633" lang="en" xmltv_id="PremierSports1.ie@HD">Premier 1 HD</channel>
   <channel site="sky.com" site_id="1290" lang="en" xmltv_id="PremierSports2.ie@HD">Premier 2 HD</channel>
   <channel site="sky.com" site_id="1635" lang="en" xmltv_id="PremierSports2.ie@HD">Premier 2 HD</channel>
-  <channel site="sky.com" site_id="5715" lang="en" xmltv_id="PTCPunjabi.in@SD">PTC PUNJABI</channel>
   <channel site="sky.com" site_id="1128" lang="en" xmltv_id="Quest.uk@HD">QUEST HD</channel>
   <channel site="sky.com" site_id="1130" lang="en" xmltv_id="Quest.uk@HD">QUEST HD</channel>
   <channel site="sky.com" site_id="3621" lang="en" xmltv_id="Quest.uk@Plus1">QUEST+1</channel>
