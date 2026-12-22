@@ -40,6 +40,7 @@
   <channel site="gatotv.com" site_id="a_mas_guate" lang="es" xmltv_id="">A+ Guate</channel>
   <channel site="gatotv.com" site_id="a_y_e_chile" lang="es" xmltv_id="">A&amp;E Chile</channel>
   <channel site="gatotv.com" site_id="adn_noticias" lang="es" xmltv_id="">ADN Noticias</channel>
+  <channel site="gatotv.com" site_id="adrenalina_sports_network" lang="es" xmltv_id="">Adrenalina Sports Network</channel>
   <channel site="gatotv.com" site_id="adult_swim_mexico" lang="es" xmltv_id="">Adult Swim México</channel>
   <channel site="gatotv.com" site_id="adult_swim_panregional" lang="es" xmltv_id="">Adult Swim Panregional</channel>
   <channel site="gatotv.com" site_id="agrotendencia_tv" lang="es" xmltv_id="">Agrotendencia TV</channel>
@@ -64,6 +65,7 @@
   <channel site="gatotv.com" site_id="bbc_news_international" lang="es" xmltv_id="">BBC News International</channel>
   <channel site="gatotv.com" site_id="bloomberg" lang="es" xmltv_id="">Bloomberg</channel>
   <channel site="gatotv.com" site_id="canal_9_noticias_paraguay" lang="es" xmltv_id="">9 Noticias Paraguay</channel>
+  <channel site="gatotv.com" site_id="capital_colombia" lang="es" xmltv_id="">Capital Colombia</channel>
   <channel site="gatotv.com" site_id="caracol_colombia" lang="es" xmltv_id="">Caracol Colombia</channel>
   <channel site="gatotv.com" site_id="cartoon_network_atlantico_norte" lang="es" xmltv_id="">Cartoon Network Atlántico Norte</channel>
   <channel site="gatotv.com" site_id="cartoonito_mexico" lang="es" xmltv_id="">Cartoonito México</channel>
@@ -183,6 +185,7 @@
   <channel site="gatotv.com" site_id="mega_chile" lang="es" xmltv_id="">Mega Chile</channel>
   <channel site="gatotv.com" site_id="meganoticias_mx" lang="es" xmltv_id="">Meganoticias MX</channel>
   <channel site="gatotv.com" site_id="mtv_centro" lang="es" xmltv_id="">MTV Centro</channel>
+  <channel site="gatotv.com" site_id="mtv_mexico" lang="es" xmltv_id="">MTV México</channel>
   <channel site="gatotv.com" site_id="mtv_sur" lang="es" xmltv_id="">MTV Sur</channel>
   <channel site="gatotv.com" site_id="multimedios_costa_rica" lang="es" xmltv_id="">Multimedios Costa Rica</channel>
   <channel site="gatotv.com" site_id="national_geographic_centro" lang="es" xmltv_id="">National Geographic Centro</channel>
