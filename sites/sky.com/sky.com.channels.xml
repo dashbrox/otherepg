@@ -293,10 +293,10 @@
   <channel site="sky.com" site_id="3356" lang="en" xmltv_id="NickJr.ie@SD">Nick Jr.</channel>
   <channel site="sky.com" site_id="4039" lang="en" xmltv_id="NickJr.uk@HD">Nick Jr. HD</channel>
   <channel site="sky.com" site_id="1857" lang="en" xmltv_id="NickJr.uk@SD">Nick Jr.</channel>
-  <channel site="sky.com" site_id="5192" lang="en" xmltv_id="NickJrToo.ie@SD">Nick Jr. Too</channel>
-  <channel site="sky.com" site_id="4340" lang="en" xmltv_id="NickJrToo.uk@SD">Nick Jr. Too</channel>
-  <channel site="sky.com" site_id="5527" lang="en" xmltv_id="Nicktoons.ie@SD">Nicktoons</channel>
-  <channel site="sky.com" site_id="1849" lang="en" xmltv_id="Nicktoons.uk@SD">Nicktoons</channel>
+  <channel site="sky.com" site_id="5192" lang="en" xmltv_id="NickJrToo.ie@SD">Nick Jr. Peppa</channel>
+  <channel site="sky.com" site_id="4340" lang="en" xmltv_id="NickJrToo.uk@SD">Nick Jr. Peppa</channel>
+  <channel site="sky.com" site_id="5527" lang="en" xmltv_id="Nicktoons.ie@SD">NickAlvinnn!!!</channel>
+  <channel site="sky.com" site_id="1849" lang="en" xmltv_id="Nicktoons.uk@SD">NickAlvinnn!!!</channel>
   <channel site="sky.com" site_id="3715" lang="en" xmltv_id="NoorTV.uk@SD">Noor TV</channel>
   <channel site="sky.com" site_id="3403" lang="en" xmltv_id="Now70s.uk@SD">NOW 70s</channel>
   <channel site="sky.com" site_id="4541" lang="en" xmltv_id="Now80s.uk@SD">NOW 80s</channel>
@@ -344,7 +344,7 @@
   <channel site="sky.com" site_id="1414" lang="en" xmltv_id="SkyAtlantic.ie@SD">Sky Atlantic</channel>
   <channel site="sky.com" site_id="4053" lang="en" xmltv_id="SkyAtlantic.uk@HD">Sky Atlantic HD</channel>
   <channel site="sky.com" site_id="1412" lang="en" xmltv_id="SkyAtlantic.uk@SD">Sky Atlantic</channel>
-  <channel site="sky.com" site_id="4014" lang="en" xmltv_id="SkyCinemaAction.uk@HD">Sky Action HD</channel>
+  <channel site="sky.com" site_id="4014" lang="en" xmltv_id="SkyCinemaAction.uk@HD">Sky Batman HD</channel>
   <channel site="sky.com" site_id="4019" lang="en" xmltv_id="SkyCinemaComedy.uk@HD">Sky Comedy HD</channel>
   <channel site="sky.com" site_id="4016" lang="en" xmltv_id="SkyCinemaDrama.uk@HD">SkyHallmark+HD</channel>
   <channel site="sky.com" site_id="4018" lang="en" xmltv_id="SkyCinemaFamily.uk@HD">Sky Family HD</channel>
