@@ -92,7 +92,6 @@
   <channel site="gatotv.com" site_id="congreso_colombia" lang="es" xmltv_id="">Canal Congreso Colombia</channel>
   <channel site="gatotv.com" site_id="de_las_estrellas_-1h_mexico" lang="es" xmltv_id="">las Estrellas - 1 Hora</channel>
   <channel site="gatotv.com" site_id="de_las_estrellas_-2h_mexico" lang="es" xmltv_id="">las Estrellas -2 Horas</channel>
-  <channel site="gatotv.com" site_id="de_pelicula" lang="es" xmltv_id="">De Película</channel>
   <channel site="gatotv.com" site_id="deutsche_welle" lang="es" xmltv_id="">DW</channel>
   <channel site="gatotv.com" site_id="discovery_channel_chile" lang="es" xmltv_id="">Discovery Channel Chile</channel>
   <channel site="gatotv.com" site_id="discovery_home_and_health_colombia" lang="es" xmltv_id="">Discovery Home &amp; Health Colombia</channel>
@@ -111,7 +110,6 @@
   <channel site="gatotv.com" site_id="ecuador_tv" lang="es" xmltv_id="">Ecuador TV</channel>
   <channel site="gatotv.com" site_id="ecuavisa_ecuador" lang="es" xmltv_id="">Ecuavisa Ecuador</channel>
   <channel site="gatotv.com" site_id="el_financiero_tv" lang="es" xmltv_id="">El Financiero TV</channel>
-  <channel site="gatotv.com" site_id="elgourmet" lang="es" xmltv_id="">Elgourmet</channel>
   <channel site="gatotv.com" site_id="enlace" lang="es" xmltv_id="">TBN</channel>
   <channel site="gatotv.com" site_id="esne_tv" lang="es" xmltv_id="">ESNE TV</channel>
   <channel site="gatotv.com" site_id="espn_2_colombia" lang="es" xmltv_id="">ESPN 2 Colombia</channel>
@@ -164,7 +162,6 @@
   <channel site="gatotv.com" site_id="golden_mexico" lang="es" xmltv_id="">Golden México</channel>
   <channel site="gatotv.com" site_id="golden_mpx" lang="es" xmltv_id="">Golden MPX</channel>
   <channel site="gatotv.com" site_id="golden_panregional" lang="es" xmltv_id="">Golden Panregional</channel>
-  <channel site="gatotv.com" site_id="golden_premier" lang="es" xmltv_id="">Golden Premier</channel>
   <channel site="gatotv.com" site_id="hbo_chile" lang="es" xmltv_id="">HBO Chile</channel>
   <channel site="gatotv.com" site_id="hbo_plus" lang="es" xmltv_id="">HBO Plus</channel>
   <channel site="gatotv.com" site_id="history_2_panregional" lang="es" xmltv_id="">History 2 Panregional</channel>
@@ -190,7 +187,6 @@
   <channel site="gatotv.com" site_id="national_geographic_centro" lang="es" xmltv_id="">National Geographic Centro</channel>
   <channel site="gatotv.com" site_id="nick_junior_latinoamerica" lang="es" xmltv_id="">Nick Jr. Latinoamérica</channel>
   <channel site="gatotv.com" site_id="nickelodeon_centro" lang="es" xmltv_id="">Nickelodeon Centro</channel>
-  <channel site="gatotv.com" site_id="nickelodeon_mexico" lang="es" xmltv_id="">Nickelodeon México</channel>
   <channel site="gatotv.com" site_id="noticias_py" lang="es" xmltv_id="">Noticias PY</channel>
   <channel site="gatotv.com" site_id="odisea" lang="es" xmltv_id="">Odisea</channel>
   <channel site="gatotv.com" site_id="panamericana_television" lang="es" xmltv_id="">Panamericana Televisión</channel>
