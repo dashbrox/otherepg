@@ -68,10 +68,13 @@
   <channel site="gatotv.com" site_id="capital_colombia" lang="es" xmltv_id="">Capital Colombia</channel>
   <channel site="gatotv.com" site_id="caracol_colombia" lang="es" xmltv_id="">Caracol Colombia</channel>
   <channel site="gatotv.com" site_id="cartoon_network_atlantico_norte" lang="es" xmltv_id="">Cartoon Network Atlántico Norte</channel>
+  <channel site="gatotv.com" site_id="cartoon_network_mexico" lang="es" xmltv_id="">Cartoon Network México</channel>
+  <channel site="gatotv.com" site_id="cartoonito_mexico" lang="es" xmltv_id="">Cartoonito México</channel>
   <channel site="gatotv.com" site_id="cartoonito_panregional" lang="es" xmltv_id="">Cartoonito Panregional</channel>
   <channel site="gatotv.com" site_id="cartoonito_sur" lang="es" xmltv_id="">Cartoonito Sur</channel>
   <channel site="gatotv.com" site_id="cdn_deportes" lang="es" xmltv_id="">CDN Deportes</channel>
   <channel site="gatotv.com" site_id="chilevision" lang="es" xmltv_id="">Chilevisión (CHV)</channel>
+  <channel site="gatotv.com" site_id="cine_mexicano" lang="es" xmltv_id="">Cine Mexicano</channel>
   <channel site="gatotv.com" site_id="cinecanal_pacifico" lang="es" xmltv_id="">Cinecanal Pacífico</channel>
   <channel site="gatotv.com" site_id="cineclick" lang="es" xmltv_id="">CineClick</channel>
   <channel site="gatotv.com" site_id="cinelatino" lang="es" xmltv_id="">Cinelatino</channel>
@@ -89,6 +92,7 @@
   <channel site="gatotv.com" site_id="congreso_colombia" lang="es" xmltv_id="">Canal Congreso Colombia</channel>
   <channel site="gatotv.com" site_id="de_las_estrellas_-1h_mexico" lang="es" xmltv_id="">las Estrellas - 1 Hora</channel>
   <channel site="gatotv.com" site_id="de_las_estrellas_-2h_mexico" lang="es" xmltv_id="">las Estrellas -2 Horas</channel>
+  <channel site="gatotv.com" site_id="de_pelicula" lang="es" xmltv_id="">De Película</channel>
   <channel site="gatotv.com" site_id="deutsche_welle" lang="es" xmltv_id="">DW</channel>
   <channel site="gatotv.com" site_id="discovery_channel_chile" lang="es" xmltv_id="">Discovery Channel Chile</channel>
   <channel site="gatotv.com" site_id="discovery_home_and_health_colombia" lang="es" xmltv_id="">Discovery Home &amp; Health Colombia</channel>
@@ -107,6 +111,7 @@
   <channel site="gatotv.com" site_id="ecuador_tv" lang="es" xmltv_id="">Ecuador TV</channel>
   <channel site="gatotv.com" site_id="ecuavisa_ecuador" lang="es" xmltv_id="">Ecuavisa Ecuador</channel>
   <channel site="gatotv.com" site_id="el_financiero_tv" lang="es" xmltv_id="">El Financiero TV</channel>
+  <channel site="gatotv.com" site_id="elgourmet" lang="es" xmltv_id="">Elgourmet</channel>
   <channel site="gatotv.com" site_id="enlace" lang="es" xmltv_id="">TBN</channel>
   <channel site="gatotv.com" site_id="esne_tv" lang="es" xmltv_id="">ESNE TV</channel>
   <channel site="gatotv.com" site_id="espn_2_colombia" lang="es" xmltv_id="">ESPN 2 Colombia</channel>
@@ -123,6 +128,7 @@
   <channel site="gatotv.com" site_id="espn_5_mexico" lang="es" xmltv_id="">ESPN 5 México</channel>
   <channel site="gatotv.com" site_id="espn_5_sudamerica" lang="es" xmltv_id="">ESPN 5 Sur</channel>
   <channel site="gatotv.com" site_id="espn_6_centroamerica_y_republica_dominicana" lang="es" xmltv_id="">ESPN 6 C. A. y R. D.</channel>
+  <channel site="gatotv.com" site_id="espn_6_mexico" lang="es" xmltv_id="">ESPN 6 México</channel>
   <channel site="gatotv.com" site_id="espn_6_sudamerica" lang="es" xmltv_id="">ESPN 6 Sur</channel>
   <channel site="gatotv.com" site_id="espn_7_sudamerica" lang="es" xmltv_id="">ESPN 7 Sudamérica</channel>
   <channel site="gatotv.com" site_id="espn_chile" lang="es" xmltv_id="">ESPN Chile</channel>
@@ -158,6 +164,7 @@
   <channel site="gatotv.com" site_id="golden_mexico" lang="es" xmltv_id="">Golden México</channel>
   <channel site="gatotv.com" site_id="golden_mpx" lang="es" xmltv_id="">Golden MPX</channel>
   <channel site="gatotv.com" site_id="golden_panregional" lang="es" xmltv_id="">Golden Panregional</channel>
+  <channel site="gatotv.com" site_id="golden_premier" lang="es" xmltv_id="">Golden Premier</channel>
   <channel site="gatotv.com" site_id="hbo_chile" lang="es" xmltv_id="">HBO Chile</channel>
   <channel site="gatotv.com" site_id="hbo_plus" lang="es" xmltv_id="">HBO Plus</channel>
   <channel site="gatotv.com" site_id="history_2_panregional" lang="es" xmltv_id="">History 2 Panregional</channel>
@@ -170,6 +177,7 @@
   <channel site="gatotv.com" site_id="investigation_discovery_panregional" lang="es" xmltv_id="">ID Panregional</channel>
   <channel site="gatotv.com" site_id="la_red_chile" lang="es" xmltv_id="">La Red Chile</channel>
   <channel site="gatotv.com" site_id="la_red_tv_guatemala" lang="es" xmltv_id="">La Red TV Guatemala</channel>
+  <channel site="gatotv.com" site_id="la_tele_paraguay" lang="es" xmltv_id="">La Tele Paraguay</channel>
   <channel site="gatotv.com" site_id="las_estrellas_latinoamerica" lang="es" xmltv_id="">Las Estrellas LATAM</channel>
   <channel site="gatotv.com" site_id="lifetime_panregional" lang="es" xmltv_id="">Lifetime PAN</channel>
   <channel site="gatotv.com" site_id="max_anime_latinoamerica" lang="es" xmltv_id="">Max Anime LATAM</channel>
@@ -183,6 +191,7 @@
   <channel site="gatotv.com" site_id="national_geographic_centro" lang="es" xmltv_id="">National Geographic Centro</channel>
   <channel site="gatotv.com" site_id="nick_junior_latinoamerica" lang="es" xmltv_id="">Nick Jr. Latinoamérica</channel>
   <channel site="gatotv.com" site_id="nickelodeon_centro" lang="es" xmltv_id="">Nickelodeon Centro</channel>
+  <channel site="gatotv.com" site_id="nickelodeon_mexico" lang="es" xmltv_id="">Nickelodeon México</channel>
   <channel site="gatotv.com" site_id="noticias_py" lang="es" xmltv_id="">Noticias PY</channel>
   <channel site="gatotv.com" site_id="odisea" lang="es" xmltv_id="">Odisea</channel>
   <channel site="gatotv.com" site_id="panamericana_television" lang="es" xmltv_id="">Panamericana Televisión</channel>
@@ -231,6 +240,7 @@
   <channel site="gatotv.com" site_id="telesistema_11" lang="es" xmltv_id="">11 de República Dominicana</channel>
   <channel site="gatotv.com" site_id="teleunion_republica_dominicana" lang="es" xmltv_id="">Teleunion</channel>
   <channel site="gatotv.com" site_id="tlc_panregional" lang="es" xmltv_id="">TLC Panregional</channel>
+  <channel site="gatotv.com" site_id="tlnovelas_latinoamerica" lang="es" xmltv_id="">TLNovelas LATAM</channel>
   <channel site="gatotv.com" site_id="tlnovelas_mexico" lang="es" xmltv_id="">TLNovelas México</channel>
   <channel site="gatotv.com" site_id="tn23" lang="es" xmltv_id="">TN23</channel>
   <channel site="gatotv.com" site_id="tnt_centroamerica_y_caribe" lang="es" xmltv_id="">TNT Centroamérica y Caribe</channel>
@@ -414,7 +424,6 @@
   <channel site="gatotv.com" site_id="star_channel_mexico" lang="es" xmltv_id="StarChannel.mx@SD">Star Channel México</channel>
   <channel site="gatotv.com" site_id="studio_universal_mexico" lang="es" xmltv_id="StudioUniversalLatinAmerica.us@Mexico">Studio Universal México</channel>
   <channel site="gatotv.com" site_id="sundance_tv_espana" lang="es" xmltv_id="SundanceTV.es@SD">Sundance TV España</channel>
-  <channel site="gatotv.com" site_id="syfy_espana" lang="es" xmltv_id="Syfy.es@SD">Syfy España</channel>
   <channel site="gatotv.com" site_id="tcm_espana" lang="es" xmltv_id="TCM.es@SD">TCM España</channel>
   <channel site="gatotv.com" site_id="tcm_panregional" lang="es" xmltv_id="TCMLatinAmerica.us@Panregional">TCM Panregional</channel>
   <channel site="gatotv.com" site_id="telecentro_tv" lang="es" xmltv_id="TeleCentro.us@SD">Telecentro TV</channel>
